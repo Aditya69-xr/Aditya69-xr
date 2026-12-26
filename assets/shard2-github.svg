@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 96" width="100%" role="img" aria-label="GITHUB - @ADITYA69-XR">
+  <defs>
+    <linearGradient id="sh2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="sh2-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="sh2-glow" cx="15%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="281" height="92" rx="16" fill="url(#sh2-bg)" stroke="url(#sh2-stroke)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="281" height="92" rx="16" fill="url(#sh2-glow)"/>
+  <circle cx="24" cy="18" r="2.2" fill="#a855f7"/>
+  <circle cx="261" cy="78" r="2.2" fill="#f43f5e"/>
+  <rect x="18" y="28" width="40" height="40" rx="11" fill="#0d1117" stroke="#a855f7" stroke-opacity="0.55"/>
+  <g transform="translate(26 36)" fill="#a855f7">
+    <path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.44 9.63 8.21 11.19.6.11.82-.26.82-.58v-2.03c-3.34.71-4.04-1.59-4.04-1.59-.55-1.36-1.33-1.72-1.33-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.49.98.11-.76.42-1.28.76-1.57-2.66-.3-5.47-1.31-5.47-5.82 0-1.29.47-2.34 1.24-3.16-.12-.3-.54-1.5.12-3.13 0 0 1.01-.32 3.3 1.21a11.7 11.7 0 0 1 6 0c2.29-1.53 3.3-1.21 3.3-1.21.66 1.63.24 2.83.12 3.13.77.82 1.24 1.87 1.24 3.16 0 4.52-2.81 5.52-5.49 5.81.43.37.82 1.09.82 2.2v3.26c0 .32.22.7.83.58C20.56 21.92 24 17.5 24 12.29 24 5.78 18.63.5 12 .5z"/>
+  </g>
+  <text x="72" y="42" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8">GITHUB</text>
+  <text x="72" y="64" fill="#f8fafc" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="700">@ADITYA69-XR</text>
+</svg>

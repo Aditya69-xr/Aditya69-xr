@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 172" width="100%" role="img" aria-label="VALENTINE PROPOSAL">
+  <defs>
+    <linearGradient id="c3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141d"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="c3-bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="576" height="168" rx="14" fill="url(#c3-bg)" stroke="url(#c3-bd)" stroke-width="1.4"/>
+  <rect x="16" y="22" width="3.5" height="24" rx="2" fill="#a855f7"/>
+  <text x="30" y="40" fill="#f8fafc" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="19" font-weight="800" letter-spacing="0.8">VALENTINE PROPOSAL</text>
+  <rect x="450.2" y="22" width="107.8" height="24" rx="7" fill="#1f1230" stroke="#a855f7" stroke-opacity="0.65"/>
+  <text x="504.1" y="38" text-anchor="middle" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">REACT · UI</text>
+  <text x="28" y="76" fill="#cbd5e1" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5">Interactive animated React &amp; Vite web experience featuring</text>
+  <text x="28" y="98" fill="#94a3b8" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5">physics button evasion, confetti &amp; Web Audio synthesizer.</text>
+  <rect x="28" y="128" width="62" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="59.0" y="144" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">React</text><rect x="100" y="128" width="58" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="129.0" y="144" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Vite</text><rect x="168" y="128" width="102" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="219.0" y="144" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">JavaScript</text>
+  <text x="554" y="144" text-anchor="end" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">REPO →</text>
+</svg>

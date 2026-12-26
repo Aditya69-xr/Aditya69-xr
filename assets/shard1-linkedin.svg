@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 96" width="100%" role="img" aria-label="LINKEDIN - ADITYA JAIN">
+  <defs>
+    <linearGradient id="sh1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="sh1-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="sh1-glow" cx="15%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="281" height="92" rx="16" fill="url(#sh1-bg)" stroke="url(#sh1-stroke)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="281" height="92" rx="16" fill="url(#sh1-glow)"/>
+  <circle cx="24" cy="18" r="2.2" fill="#22d3ee"/>
+  <circle cx="261" cy="78" r="2.2" fill="#a855f7"/>
+  <rect x="18" y="28" width="40" height="40" rx="11" fill="#0d1117" stroke="#22d3ee" stroke-opacity="0.55"/>
+  <g transform="translate(26 36)" fill="#22d3ee">
+    <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-1 1.8-2.2 3.8-2.2 4.1 0 4.8 2.7 4.8 6.2V24h-4v-7.8c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1V24H8V8z"/>
+  </g>
+  <text x="72" y="42" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8">LINKEDIN</text>
+  <text x="72" y="64" fill="#f8fafc" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="700">ADITYA JAIN</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="100%" role="img" aria-label="GRAND LINE ACTIVITY">
+  <defs>
+    <linearGradient id="sa-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="30%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="22" x2="1180" y2="22" stroke="url(#sa-line)" stroke-width="1.3"/>
+  <rect x="470" y="7" width="260" height="30" rx="15" fill="#0d1117" stroke="#22d3ee" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="490" cy="22" r="3" fill="#22d3ee"/>
+  <circle cx="710" cy="22" r="3" fill="#22d3ee"/>
+  <text x="600" y="26.5" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="3.2">GRAND LINE ACTIVITY</text>
+</svg>
