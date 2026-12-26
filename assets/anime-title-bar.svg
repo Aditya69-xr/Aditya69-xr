@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="100%" role="img" aria-label="ADITYA69-XR Anime Shonen Title">
+  <defs>
+    <linearGradient id="tb-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#170a12"/>
+      <stop offset="50%" stop-color="#120b1f"/>
+      <stop offset="100%" stop-color="#091620"/>
+    </linearGradient>
+    <linearGradient id="tb-grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="28%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#e879f9"/>
+      <stop offset="80%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="tb-slash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fef08a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tb-clip">
+      <polygon points="18,4 1196,4 1196,118 1178,134 4,134 4,20"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .tb-sweep { animation: tbSweep 4.2s ease-in-out infinite; }
+    .tb-pulse { animation: tbPulse 2.2s ease-in-out infinite; }
+    @keyframes tbSweep {
+      0% { transform: translateX(-1200px); opacity: 0; }
+      25% { opacity: 0.95; }
+      75% { opacity: 0.95; }
+      100% { transform: translateX(1200px); opacity: 0; }
+    }
+    @keyframes tbPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tb-sweep, .tb-pulse { animation: none; }
+    }
+  ]]></style>
+  <g clip-path="url(#tb-clip)">
+    <rect width="1200" height="138" fill="url(#tb-bg)"/>
+    <polygon points="22,14 295,14 283,38 14,38" fill="#090b10" stroke="#f43f5e" stroke-opacity="0.7"/>
+    <circle class="tb-pulse" cx="32" cy="26" r="3.5" fill="#f43f5e"/>
+    <text x="44" y="30" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.1">鬼滅 × 呪術 × ONE PIECE</text>
+
+    <polygon points="942,14 1184,14 1184,38 930,38" fill="#090b10" stroke="#22d3ee" stroke-opacity="0.7"/>
+    <text x="1060" y="30" text-anchor="middle" fill="#a5f3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.1">3D WEBGL · EDGE AI</text>
+
+    <rect class="tb-sweep" x="0" y="76" width="440" height="2.5" fill="url(#tb-slash)"/>
+    <text x="600" y="78" text-anchor="middle" fill="url(#tb-grad)" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="7">ADITYA69-XR</text>
+    <text x="600" y="108" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="3">ADITYA JAIN  //  3D FRONTEND &amp; CREATIVE TECHNOLOGIST  //  JODHPUR</text>
+    <text x="600" y="125" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2">HINOKAMI BREATHING  ·  CURSED DOMAIN  ·  GRAND LINE</text>
+  </g>
+  <polygon points="18,4 1196,4 1196,118 1178,134 4,134 4,20" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
