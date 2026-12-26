@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="100%" role="img" aria-label="Aditya69-xr GitHub Telemetry">
+  <defs>
+    <linearGradient id="gs-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141d"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="gs-bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="456" height="191" rx="14" fill="url(#gs-bg)" stroke="url(#gs-bd)" stroke-width="1.4"/>
+  <text x="24" y="34" fill="#f43f5e" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="16" font-weight="800">Aditya69-xr's GitHub Stats</text>
+
+  <g font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+    <circle cx="30" cy="64" r="4" fill="#f59e0b"/>
+    <text x="44" y="68" fill="#cbd5e1">Total Contributions (1y):</text>
+    <text x="268" y="68" text-anchor="end" fill="#f8fafc" font-weight="700">30</text>
+
+    <circle cx="30" cy="92" r="4" fill="#f43f5e"/>
+    <text x="44" y="96" fill="#cbd5e1">Public Repositories:</text>
+    <text x="268" y="96" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
+
+    <circle cx="30" cy="120" r="4" fill="#22d3ee"/>
+    <text x="44" y="124" fill="#cbd5e1">Total Stars Earned:</text>
+    <text x="268" y="124" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
+
+    <circle cx="30" cy="148" r="4" fill="#a855f7"/>
+    <text x="44" y="152" fill="#cbd5e1">Followers / Following:</text>
+    <text x="268" y="152" text-anchor="end" fill="#f8fafc" font-weight="700">8 / 24</text>
+
+    <circle cx="30" cy="174" r="4" fill="#10b981"/>
+    <text x="44" y="178" fill="#cbd5e1">Base Location:</text>
+    <text x="268" y="178" text-anchor="end" fill="#94a3b8" font-weight="600">Jodhpur, IN</text>
+  </g>
+
+  <g transform="translate(368 106)">
+    <circle r="48" fill="#0d1117" stroke="#1e293b" stroke-width="6"/>
+    <circle r="48" fill="none" stroke="#f43f5e" stroke-width="4" stroke-dasharray="195 110" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="38" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="-2" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="22" font-weight="900">XR</text>
+    <text x="0" y="16" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1">3D · AI</text>
+  </g>
+</svg>
