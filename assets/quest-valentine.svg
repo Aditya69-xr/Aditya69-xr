@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 176" width="100%" role="img" aria-label="VALENTINE PROPOSAL">
+  <defs>
+    <linearGradient id="q3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,3 577,3 577,158 561,173 3,173 3,18" fill="url(#q3-bg)" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.5"/>
+  <polygon points="16,3 175,3 158,30 3,30 3,18" fill="#a855f7" fill-opacity="0.18"/>
+  <text x="16" y="21" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="1.2">CURSED DOMAIN · UI</text>
+  <polygon points="438,14 564,14 552,38 426,38" fill="#a855f7"/>
+  <text x="495" y="30" text-anchor="middle" fill="#090b10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="900" letter-spacing="1">A-RANK</text>
+  <text x="22" y="64" fill="#f8fafc" font-family="'Segoe UI', Inter, sans-serif" font-size="21" font-weight="900" letter-spacing="0.7">VALENTINE PROPOSAL</text>
+  <text x="22" y="92" fill="#cbd5e1" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5">Interactive animated React &amp; Vite web experience featuring</text>
+  <text x="22" y="112" fill="#94a3b8" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5">physics button evasion, confetti &amp; Web Audio synthesizer.</text>
+  <polygon points="24,132 84,132 78,154 18,154" fill="#161b22" stroke="#30363d"/><text x="51.0" y="147" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">React</text><polygon points="96,132 154,132 148,154 90,154" fill="#161b22" stroke="#30363d"/><text x="122.0" y="147" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">Vite</text><polygon points="166,132 226,132 220,154 160,154" fill="#161b22" stroke="#30363d"/><text x="193.0" y="147" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">UI/FX</text>
+  <text x="556" y="148" text-anchor="end" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1">OPEN QUEST →</text>
+</svg>

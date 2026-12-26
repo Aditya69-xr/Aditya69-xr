@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="100%" role="img" aria-label="Anime Crossover Closing Manga Panel">
+  <defs>
+    <linearGradient id="cl-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#170c14"/>
+      <stop offset="50%" stop-color="#130d21"/>
+      <stop offset="100%" stop-color="#0b1720"/>
+    </linearGradient>
+    <linearGradient id="cl-bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <polygon points="18,4 1196,4 1196,118 1178,134 4,134 4,20" fill="url(#cl-bg)" stroke="url(#cl-bd)" stroke-width="1.6"/>
+  <polygon points="24,18 190,18 176,42 24,42" fill="#f43f5e"/>
+  <text x="102" y="34" text-anchor="middle" fill="#090b10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="900" letter-spacing="1.2">TO BE CONTINUED</text>
+  <text x="1055" y="35" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">つづく // ADITYA69-XR</text>
+  <text x="600" y="80" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', Inter, sans-serif" font-size="18.5" font-style="italic" font-weight="700">"Set your heart ablaze, expand your domain, and sail for the Grand Line."</text>
+  <text x="600" y="108" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">ADITYA JAIN  ·  JODHPUR, INDIA  ·  OPEN TO COLLABORATION</text>
+</svg>
