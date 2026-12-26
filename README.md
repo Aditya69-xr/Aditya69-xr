@@ -20,8 +20,8 @@
 
 <p align="center">
   <img src="https://hits.sh/github.com/Aditya69-xr.svg?style=for-the-badge&label=BOUNTY%20VIEWS&color=f43f5e&labelColor=0d1117" alt="Profile Views" />&nbsp;
-  <img src="https://badge.ava.kim/badge.svg?pack=year&style=for-the-badge&color=a855f7&labelColor=0d1117&label=2026+PROGRESS" alt="2026 Progress" />&nbsp;
-  <img src="https://badge.ava.kim/badge.svg?tz=Asia/Kolkata&pack=dev-humor,tech-facts&seed=Aditya69-xr&style=for-the-badge&color=22d3ee&labelColor=0d1117" alt="Daily Dev Telemetry" />
+  <img src="https://img.shields.io/github/followers/Aditya69-xr?style=for-the-badge&label=CREW%20FOLLOWERS&color=a855f7&labelColor=0d1117" alt="Followers" />&nbsp;
+  <img src="https://img.shields.io/badge/STYLE-DS_%C3%97_JJK_%C3%97_OP-22d3ee?style=for-the-badge&labelColor=0d1117" alt="Anime Crossover Style" />
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aditya69-xr&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=f43f5e&icon_color=f59e0b&text_color=e2e8f0" height="175" alt="Aditya's GitHub Stats" />&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya69-xr&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=a855f7&text_color=e2e8f0" height="175" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/card-stats.svg?v=1" width="49%" alt="Aditya69-xr GitHub Stats" />&nbsp;<img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/card-langs.svg?v=1" width="49%" alt="Core Languages and Craft" />
 </p>
 
 <p align="center">
