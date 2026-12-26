@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-demonslayer.svg?v=1" width="32.6%" alt="Demon Slayer Panel" />&nbsp;<img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-jjk.svg?v=1" width="32.6%" alt="Jujutsu Kaisen Panel" />&nbsp;<img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-onepiece.svg?v=1" width="32.6%" alt="One Piece Panel" />
+  <img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-demonslayer.svg?v=2" width="32.6%" alt="Demon Slayer Panel" />&nbsp;<img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-jjk.svg?v=1" width="32.6%" alt="Jujutsu Kaisen Panel" />&nbsp;<img src="https://raw.githubusercontent.com/Aditya69-xr/Aditya69-xr/main/assets/panel-onepiece.svg?v=1" width="32.6%" alt="One Piece Panel" />
 </p>
 
 <p align="center">
